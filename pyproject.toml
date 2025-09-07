@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaohongshu-cover-generator"
+version = "0.1.0"
+description = "MCP tool for generating Xiaohongshu cover images"
+authors = [{name = "Developer"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=10.0.0",
+    "requests>=2.31.0",
+    "mcp>=1.0.0",
+    "fastmcp>=2.12.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "ruff"]
+
+[project.scripts]
+xiaohongshu-cover-generator = "xiaohongshu_cover_generator.__main__:main"
+
+[tool.uv]
+dev-dependencies = ["pytest", "black", "ruff"]
+
+[tool.uv.sources]
+# 使用uv的默认源配置

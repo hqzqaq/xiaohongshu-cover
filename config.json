@@ -1,0 +1,36 @@
+{
+  "font_path": "C:\\Windows\\Fonts\\msyh.ttc",
+  "default_style": "xiaohongshu",
+  "default_background_color": "#F8F6F0",
+  "default_text_color": "#2C2C2C",
+  "default_highlight_color": "#9ACD32",
+  "supported_styles": ["xiaohongshu", "minimal", "gradient", "elegant", "vibrant"],
+  "image_quality": 95,
+  "max_title_length": 100,
+  "xiaohongshu_style": {
+    "description": "小红书官方风格，温暖米白背景，支持关键词高亮",
+    "background_color": "#F8F6F0",
+    "text_color": "#2C2C2C",
+    "highlight_color": "#9ACD32",
+    "quote_decoration": true,
+    "smart_layout": true
+  },
+  "style_presets": {
+    "lifestyle": {
+      "highlight_color": "#FF6B6B",
+      "description": "生活方式分享"
+    },
+    "beauty": {
+      "highlight_color": "#4ECDC4", 
+      "description": "美妆护肤分享"
+    },
+    "travel": {
+      "highlight_color": "#45B7D1",
+      "description": "旅行攻略分享"
+    },
+    "food": {
+      "highlight_color": "#FFA07A",
+      "description": "美食探店分享"
+    }
+  }
+}
